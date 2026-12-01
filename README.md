@@ -8,6 +8,7 @@ downloads my favorite windows apps by Poweshell scripting
   - Steam            (winget)            - always
   - Discord          (winget)            - always
   - VS Code          (winget)            - optional
+  - File Pilot       (winget)            - optional
   - Pebrel terminal  (GitHub release)    - optional
 
 ## How to Use the Script
