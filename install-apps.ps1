@@ -8,7 +8,7 @@
     Steam            (winget)            - always
     Discord          (winget)            - always
     VS Code          (winget)            - optional
-    File Pilot       (winget)            - optional
+    Fast File Manager (GitHub release)   - optional
     Pebrel terminal  (GitHub release)    - optional
 
   Run from a NORMAL (non-admin) PowerShell window. Spotify refuses to install
@@ -36,7 +36,7 @@ $Apps = @(
     @{ Name = "Steam";     Type = "winget"; Id = "Valve.Steam";                Optional = $false },
     @{ Name = "Discord";   Type = "winget"; Id = "Discord.Discord";            Optional = $false },
     @{ Name = "VS Code";   Type = "winget"; Id = "Microsoft.VisualStudioCode"; Optional = $true  },
-    @{ Name = "File Pilot"; Type = "winget"; Id = "Voidstar.FilePilot";        Optional = $true  },
+    @{ Name = "Fast File Manager"; Type = "github"; Id = "sShaAanGg/fast-file-manager"; Optional = $true },
     @{ Name = "Pebrel";    Type = "github"; Id = "Kuddev/pebrel";              Optional = $true
        AssetPattern = '^Pebrel-v[\d\.]+-windows-x64-setup\.exe$'
        RegistryName = 'Pebrel*'
