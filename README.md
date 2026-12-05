@@ -9,6 +9,7 @@ downloads my favorite windows apps by Poweshell scripting
   - Discord          (winget)            - always
   - VS Code          (winget)            - optional
   <!-- - Fast File Manager (GitHub release)   - optional -->
+  - Powershell jq    (winget)            - optional
   - Pebrel terminal  (GitHub release)    - optional
 
 ## How to Use the Script
